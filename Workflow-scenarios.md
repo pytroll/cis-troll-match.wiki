@@ -6,6 +6,10 @@
 * Perform strict intersecting match (use locations where observations from all three sets are present)
 * Result is a pandas.dataframe object that contains matchups with all observations. Dataframe object has plotting and statistical methods already implemented.
 
+# TODO:
+* Select the test date for the demonstration
+* Identify the products (CTH, CPH, lidar products listed below)
+
 # Notes
 ## Reading CALIOP data
 comment by @ninahakansson on which channels should be used:
