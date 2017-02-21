@@ -8,7 +8,7 @@
 
 # Notes
 ## Reading CALIOP data
-comment by @ninahakansson:
+comment by @ninahakansson on which channels should be used:
 > These ones we are currently not matching as they are larger and we have not needed them yet:
 >         "Spacecraft_Position"
 >         "Attenuated_Backscatter_Statistics_1064" 
