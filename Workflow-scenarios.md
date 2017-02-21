@@ -1,3 +1,5 @@
+Below is the description of the basic scenario that could be used for the demonstration at the EUMETSAT 2017 conference in Rome.
+
 # GEO, LEO and Lidar observations matchup
 
 * Read in observations with different type of geometry: polar orbiter, geostationary and lidar 1d measurements.
