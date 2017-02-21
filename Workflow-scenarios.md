@@ -1,4 +1,4 @@
-GEO, LEO and Lidar observations matchup
+# GEO, LEO and Lidar observations matchup
 
 ## Read and collocate observations with different type of geometry: polar orbiter, geostationary and lidar 1d measurements.
 * Perform parallax correction
