@@ -10,7 +10,14 @@ Below is the description of the basic scenario that could be used for the demons
 
 # TODO:
 * Select the test date for the demonstration
-* Identify the products (CTH, CPH, lidar products listed below)
+* Identify the products (Cloud Mask, CTH, CPH, lidar products listed below)
+
+#Notes:
+comment by @ankesmhi
+##
+-for matching cloud Mask to Lidar features SMHI should contribute the rules. there is no one to one match to a single lidar feature! at what stage should this be done?
+##
+-quality flags should be observed - guess this step is prior to parallax correction
 
 # Notes
 ## Reading CALIOP data
