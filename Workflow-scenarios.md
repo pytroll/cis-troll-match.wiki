@@ -9,38 +9,39 @@
 # Notes
 ## Reading CALIOP data
 comment by @ninahakansson on which channels should be used:
+```
+These ones we are currently not matching as they are larger and we have not needed them yet:
+        "Spacecraft_Position"
+        "Attenuated_Backscatter_Statistics_1064" 
+        "Attenuated_Backscatter_Statistics_532"
+        "Attenuated_Total_Color_Ratio_Statistics" 
+        "Volume_Depolarization_Ratio_Statistics" 
+        "Particulate_Depolarization_Ratio_Statistics" 
+        "Cirrus_Shape_Parameter" 
+        "Cirrus_Shape_Parameter_Invalid_Points"
+        "Cirrus_Shape_Parameter_Uncertainty" 
 
-`These ones we are currently not matching as they are larger and we have not needed them yet:`
-        `"Spacecraft_Position"`
-        `"Attenuated_Backscatter_Statistics_1064" `
-        `"Attenuated_Backscatter_Statistics_532"`
-        `"Attenuated_Total_Color_Ratio_Statistics" `
-        `"Volume_Depolarization_Ratio_Statistics" `
-        `"Particulate_Depolarization_Ratio_Statistics" `
-        `"Cirrus_Shape_Parameter" `
-        `"Cirrus_Shape_Parameter_Invalid_Points"`
-        `"Cirrus_Shape_Parameter_Uncertainty" `
+These we are using much:
+         'elevation'
+           'longitude'
+            'latitude'
+            'layer_top_altitude'
+            'layer_top_temperature'
+            'layer_top_pressure'
+            'midlayer_temperature'
+            'layer_base_altitude'
+            'number_layers_found'
+            'igbp_surface_type'
+            'nsidc_surface_type'
+            'profile_time'
+            'feature_classification_flags'
+            'day_night_flag'
+            'feature_optical_depth_532'
+            'single_shot_cloud_cleared_fraction'
+            'profile_id'
 
-`These we are using much:`
-         `'elevation'`
-           `'longitude'`
-            `'latitude'`
-            `'layer_top_altitude'`
-            `'layer_top_temperature'`
-            `'layer_top_pressure'`
-            `'midlayer_temperature'`
-            `'layer_base_altitude'`
-            `'number_layers_found'`
-            `'igbp_surface_type'`
-            `'nsidc_surface_type'`
-            `'profile_time'`
-            `'feature_classification_flags'`
-            `'day_night_flag'`
-            `'feature_optical_depth_532'`
-            `'single_shot_cloud_cleared_fraction'`
-            `'profile_id'`
+And from the version 4 I would want also this one:
+ssNumber_Layers_Found (3 or 15 pixel in this correspond to one pixel in NumberLayers_Found (1km or 5km))
 
-`And from the version 4 I would want also this one:`
-`ssNumber_Layers_Found (3 or 15 pixel in this correspond to one pixel in NumberLayers_Found (1km or 5km))`
-
-`For a match pixel in 1km calipso file, I would want to know how many of the 3 pixels in ssNumber_Layers_Found where greater than 0.`
+For a match pixel in 1km calipso file, I would want to know how many of the 3 pixels in ssNumber_Layers_Found where greater than 0.
+```
